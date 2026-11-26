@@ -1,0 +1,7 @@
+# PowerPoint export of the deck. From this folder:
+#   quarto render index.qmd --to pptx --metadata-file _pptx.yml
+# _reference.pptx is the pandoc default template with left aligned teal
+# titles and a smaller body font. _pptx.lua reshapes the reveal.js slides.
+reference-doc: _reference.pptx
+filters:
+  - _pptx.lua
