@@ -1,5 +1,9 @@
 project:
   type: website
+  # The course video is only referenced from raw HTML, so list it here to
+  # make sure it is copied to _site.
+  resources:
+    - "outputs/media/*"
 
 website:
   title: "FAIRqual"
@@ -28,6 +32,8 @@ website:
         text: Home
       - text: "About"
         href: about.qmd
+      - text: "Outputs & Data"
+        href: outputs/index.qmd
       - text: "Blog"
         href: blog/
       - text: "Slides"
@@ -48,13 +54,13 @@ website:
 format:
   html:
     theme:
-      light: [litera, style/theme.scss]
+      light: [litera, style/theme.scss, style/landing.scss]
     highlight-style: a11y-dark
     css: style/styles.css
     code-copy: true
     code-overflow: wrap
     toc: true
-    mainfont: "Atkinson Hyperlegible"
+    mainfont: "Atkinson Hyperlegible Next"
     grid:
       sidebar-width: 250px
       body-width: 900px
